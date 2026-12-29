@@ -21,9 +21,3 @@ Application web statique, sans dépendance externe et sans clé API, conçue pou
 - **Protection CSV (formules)** : `escapeCsvField` neutralise les préfixes texte à risque (`=`, `+`, `-`, `@`, `\t`, `\r`, `\n`) par une apostrophe `'` avant l'export, sans altérer les valeurs numériques.
 - **DOM** : rendu via `textContent` et `replaceChildren()` (aucun `innerHTML` non échappé).
 - **Stockage** : `localStorage` est destiné à un usage local/non sensible ; aucune donnée confidentielle ne doit y être déposée.
-
-## Utilisation en local et publication
-
-1. Ouvrir `index.html` via un serveur local (ou l'aperçu de l'éditeur) pour vérifier l'affichage et les tests.
-2. Sur GitHub, téléverser `index.html`, `styles.css`, `app.js` et `README.md` à la racine du dépôt.
-3. Activer **Settings > Pages** sur la branche `main` (`/ (root)`).
